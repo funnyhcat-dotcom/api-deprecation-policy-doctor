@@ -1,0 +1,21 @@
+{
+  "name": "api-deprecation-policy-doctor",
+  "version": "0.1.0",
+  "description": "CLI checker for API deprecation and migration documentation quality.",
+  "type": "module",
+  "bin": {
+    "api-deprecation-policy-doctor": "bin/api-deprecation-policy-doctor.js"
+  },
+  "scripts": {
+    "check": "node --test && node bin/api-deprecation-policy-doctor.js examples/good.md --min-score 90 && node bin/api-deprecation-policy-doctor.js examples/bad.md --min-score 90 --expect-fail",
+    "test": "node --test"
+  },
+  "keywords": ["api", "deprecation", "sunset", "migration", "developer-experience", "documentation", "cli"],
+  "author": "funnyhcat-dotcom",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "files": ["bin/", "src/", "examples/", "docs/", "assets/", "README.md", "LICENSE", "CHANGELOG.md"],
+  "repository": { "type": "git", "url": "git+https://github.com/funnyhcat-dotcom/api-deprecation-policy-doctor.git" },
+  "bugs": { "url": "https://github.com/funnyhcat-dotcom/api-deprecation-policy-doctor/issues" },
+  "homepage": "https://github.com/funnyhcat-dotcom/api-deprecation-policy-doctor#readme"
+}
